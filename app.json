@@ -38,7 +38,9 @@
       },
       "eas": {
         "projectId": "e486eb59-8b9d-416d-99f6-36a8fc9135ff"
-      }
+      },
+      "supabaseUrl": "https://avuspzxfsjkkdakxeenp.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF2dXNwenhmc2pra2Rha3hlZW5wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjMwNTA1ODcsImV4cCI6MjA3ODYyNjU4N30.1Pe7Cl6ykQ-LTrI0jcIfkxVgYND97iYjfAKOiwf4vMs"
     },
     "owner": "anuragunnava"
   }
