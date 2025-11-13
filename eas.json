@@ -6,7 +6,7 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "node": "22.16.0",
+      "node": "20",
       "ios": {
         "simulator": true
       },
@@ -16,7 +16,7 @@
     },
     "preview": {
       "distribution": "internal",
-      "node": "22.16.0",
+      "node": "20",
       "ios": {
         "simulator": false
       },
@@ -25,7 +25,7 @@
       }
     },
     "production": {
-      "node": "22.16.0",
+      "node": "20",
       "ios": {
         "simulator": false
       },
