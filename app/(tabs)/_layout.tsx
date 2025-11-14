@@ -1,4 +1,5 @@
 import { Tabs } from 'expo-router';
+import { Text } from 'react-native';
 import { theme } from '@/constants/theme';
 
 export default function TabsLayout() {
@@ -48,5 +49,5 @@ export default function TabsLayout() {
 }
 
 function TabBarIcon({ name, color }: { name: string; color: string }) {
-  return <span style={{ fontSize: 24, filter: `grayscale(${color === theme.colors.text.tertiary ? 1 : 0})` }}>{name}</span>;
+  return <Text style={{ fontSize: 24, color }}>{name}</Text>;
 }
